@@ -1,6 +1,6 @@
 # Sequential Calculator
 
-A sequential 4-function calculator implemented in Verilog for EECS 270 (Digital Logic Design) at the University of Michigan.
+Hardware description of a sequential 4-function calculator written in Verilog for EECS 270 (Digital Logic Design) at the University of Michigan.
 
 ## Overview
 
